@@ -15,6 +15,7 @@ A featured list of cutting-edge AI video generation and editing tools that are t
 - [Seedance](https://seed.bytedance.com/seedance/) - Platform with sophisticated motion and dance generation capabilities, creating realistic dance and movement sequences with precise choreography control.
 - [Pixverse](https://pixverse.ai/) - AI tool capable of creating imaginative high-quality videos from text descriptions and bringing static images to life with realistic motion effects.
 - [Magi-1.video](https://magi-1.video/) - Innovative AI video generation platform with unique features for transforming text descriptions into detailed video content with advanced narrative capabilities.
+- [AlphaDrama](https://www.getalphadrama.com) - AI studio that turns stories/scripts into vertical 9:16 short dramas with the same locked characters across episodes, 9 native languages, one-click Autopilot; Seedance 2.5 30s $2.50-$3.33, plans from $19/mo (checked Dec 2026).
 
 ## Contributing
 
